@@ -1,0 +1,10 @@
+{
+  "name": "legal-brain-academy-site",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Legal Brain Academy static website: Cohort 2.0 homepage and Cohort 01 archive.",
+  "scripts": {
+    "start": "npx --yes serve@14 . -l 3000",
+    "build": "echo \"Static site: no build step required.\""
+  }
+}
