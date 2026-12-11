@@ -199,7 +199,7 @@
   var heroCta = document.getElementById('heroCta');
   if (bar && heroCta && 'IntersectionObserver' in window) {
     var past = false, blocked = {};
-    var blockers = ['enrolCta', 'enrol', 'siteFooter'].map(function (id) { return document.getElementById(id); }).filter(Boolean);
+    var blockers = ['enrolCta', 'enrol', 'finalCta', 'apply', 'siteFooter'].map(function (id) { return document.getElementById(id); }).filter(Boolean);
     function sync() {
       var any = Object.keys(blocked).some(function (k) { return blocked[k]; });
       // stay out of the way while a cookie-consent banner is asking for a choice
